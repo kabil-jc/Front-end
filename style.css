@@ -1,0 +1,42 @@
+.name{
+    text-align: center;
+}
+.title{
+    text-align:center;
+    color:grey;
+}
+.contact{
+    text-align:center;
+    color:blue;
+}
+.summary-text{
+    font-family: 'Courier New', Courier, monospace;
+    font-size:20px;
+}
+hr{
+    margin-top:0;
+}
+.summary{
+    margin-bottom:0;
+}
+.Tech{
+    margin-bottom:0;
+}
+.Projects{
+    margin-bottom:0;
+}
+.edu{
+    margin-bottom:0;
+}
+.list{
+    font-family: 'Courier New', Courier, monospace;
+    font-size:20px;
+}
+.pl{
+    font-family: 'Courier New', Courier, monospace;
+    font-size:20px;
+}
+.edu-list{
+    font-family: 'Courier New', Courier, monospace;
+    font-size:20px;
+}
